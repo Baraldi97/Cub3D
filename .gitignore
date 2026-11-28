@@ -1,0 +1,7 @@
+obj/
+cub3D
+*.o
+*.a
+minilibx-linux/Makefile.gen
+minilibx-linux/test/Makefile.gen
+minilibx-linux/test/mlx-test
