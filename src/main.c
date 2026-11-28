@@ -6,7 +6,7 @@
 /*   By: rcosta <rcosta@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 19:55:00 by rcosta            #+#    #+#             */
-/*   Updated: 2026/11/28 19:55:00 by rcosta           ###   ########.fr       */
+/*   Updated: 2026/11/28 20:11:15 by rcosta           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,7 +41,7 @@ int	main(int argc, char **argv)
 
 	zero_game(&game);
 	if (argc != 2)
-		return (print_error("uso: ./cub3D <mapa.cub>"), 1);
+		return (print_error("use: ./cub3D <map.cub>"), 1);
 	if (parse_scene(argv[1], &game.map) != 0)
 	{
 		free_map(&game.map);
